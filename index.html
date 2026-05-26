@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>L'Arche de l'Alliance Kimbanseke — Église de Foi et de Grâce</title>
+  <meta name="description" content="Église L'Arche de l'Alliance Kimbanseke — Un lieu de foi, d'espérance et de transformation divine à Kinshasa, RDC.">
+  <meta name="author" content="L'Arche de l'Alliance">
+  <meta property="og:title" content="L'Arche de l'Alliance Kimbanseke">
+  <meta property="og:description" content="Un lieu de foi, d'espérance et de transformation divine à Kinshasa.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="style.css">
+  <!-- Inline SVG icon definitions -->
+  <svg style="display:none">
+    <defs>
+      <symbol id="icon-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></symbol>
+      <symbol id="icon-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></symbol>
+      <symbol id="icon-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+      <symbol id="icon-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></symbol>
+      <symbol id="icon-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></symbol>
+      <symbol id="icon-calendar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></symbol>
+      <symbol id="icon-music" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></symbol>
+      <symbol id="icon-baby" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12h.01"/><path d="M15 12h.01"/><path d="M10 16c.5.3 1.2.5 2 .5s1.5-.2 2-.5"/><path d="M19 6.3a9 9 0 0 1 1.8 3.9 2 2 0 0 1 0 3.6 9 9 0 0 1-17.6 0 2 2 0 0 1 0-3.6A9 9 0 0 1 12 3c2 0 3.5 1 5 2.3z"/></symbol>
+      <symbol id="icon-quote" viewBox="0 0 24 24" fill="currentColor"><path d="M11.5 3C6.8 3 3 6.8 3 11.5c0 2.5 1.1 4.7 2.8 6.2L3 22l4.5-1.5c1.2.5 2.5.8 3.9.8h.1c4.7 0 8.5-3.8 8.5-8.5S16.2 3 11.5 3z" opacity="0"/><path d="M3 21c3 0 7-1.5 7-5.5S7 10 3 10v11z"/><path d="M14 21c3 0 7-1.5 7-5.5S18 10 14 10v11z"/></symbol>
+      <symbol id="icon-chevron-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></symbol>
+      <symbol id="icon-chevron-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></symbol>
+      <symbol id="icon-play" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></symbol>
+      <symbol id="icon-clock-fill" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></symbol>
+      <symbol id="icon-send" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></symbol>
+      <symbol id="icon-map-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+      <symbol id="icon-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.84.32 1.65.58 2.42a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.77.26 1.58.46 2.42.58A2 2 0 0 1 22 16.92z"/></symbol>
+      <symbol id="icon-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></symbol>
+      <symbol id="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></symbol>
+      <symbol id="icon-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></symbol>
+      <symbol id="icon-facebook" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></symbol>
+      <symbol id="icon-instagram" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></symbol>
+      <symbol id="icon-youtube" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></symbol>
+      <symbol id="icon-twitter" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53A4.48 4.48 0 0 0 12 8.5v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></symbol>
+      <symbol id="icon-message" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></symbol>
+      <symbol id="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></symbol>
+      <symbol id="icon-gift" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 12 20 22 4 22 4 12"/><rect x="2" y="7" width="20" height="5"/><line x1="12" y1="22" x2="12" y2="7"/><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></symbol>
+      <symbol id="icon-building" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V7l8-4 8 4v14"/><path d="M9 21v-6h6v6"/></symbol>
+    </defs>
+  </svg>
+</head>
+<body>
+
+  <!-- ========================= NAVBAR ========================= -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#accueil" class="navbar-logo">
+        <div class="logo-icon">A</div>
+        <span>L'Arche de l'Alliance</span>
+      </a>
+
+      <div class="navbar-links">
+        <a href="#accueil">Accueil</a>
+        <a href="#apropos">À Propos</a>
+        <a href="#pasteur">Pasteur</a>
+        <a href="#programmes">Programmes</a>
+        <a href="#sermons">Sermons</a>
+        <a href="#galerie">Galerie</a>
+        <a href="#contact">Contact</a>
+        <a href="#donner" class="btn-gold">Donner</a>
+      </div>
+
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Menu">
+        <svg><use href="#icon-menu"/></svg>
+      </button>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#accueil">Accueil</a>
+      <a href="#apropos">À Propos</a>
+      <a href="#pasteur">Pasteur</a>
+      <a href="#programmes">Programmes</a>
+      <a href="#sermons">Sermons</a>
+      <a href="#galerie">Galerie</a>
+      <a href="#contact">Contact</a>
+      <a href="#donner" class="btn-gold">Donner</a>
+    </div>
+  </nav>
+
+  <!-- ========================= HERO ========================= -->
+  <section class="hero" id="accueil">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=1920&q=80" alt="Lumière céleste" loading="eager">
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-overlay-right"></div>
+
+    <div class="hero-content">
+      <p class="label-gold">Église L'Arche de l'Alliance — Kimbanseke</p>
+      <h1>
+        <span style="color:var(--foreground)">Bienvenue à</span><br>
+        <span class="text-gradient-gold">L'Arche de l'Alliance</span>
+      </h1>
+      <p>Un lieu de foi, d'espérance et de transformation divine. Venez vivre une expérience spirituelle unique.</p>
+      <div class="hero-buttons">
+        <a href="#contact" class="btn-gold">Nous Rejoindre</a>
+        <a href="#programmes" class="btn-glass">Nos Programmes</a>
+      </div>
+    </div>
+
+    <div class="scroll-indicator">
+      <div class="scroll-indicator-inner">
+        <div class="scroll-indicator-dot"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= ABOUT ========================= -->
+  <section id="apropos" class="section-padding bg-gradient-navy">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="label-gold">Qui sommes-nous</p>
+        <h2>À Propos de <span class="text-gradient-gold">Notre Église</span></h2>
+        <p>Fondée sur les principes de la foi chrétienne, L'Arche de l'Alliance est un phare de lumière dans la commune de Kimbanseke, guidant les âmes vers la grâce divine.</p>
+      </div>
+
+      <div class="about-cards">
+        <div class="card-premium about-card reveal">
+          <div class="icon-wrap"><svg><use href="#icon-heart"/></svg></div>
+          <h3>Amour & Compassion</h3>
+          <p>Un foyer spirituel où chaque âme est accueillie avec amour et bienveillance.</p>
+        </div>
+        <div class="card-premium about-card reveal" style="transition-delay:0.15s">
+          <div class="icon-wrap"><svg><use href="#icon-book"/></svg></div>
+          <h3>Enseignement Biblique</h3>
+          <p>Une prédication profonde enracinée dans la Parole de Dieu pour transformer les vies.</p>
+        </div>
+        <div class="card-premium about-card reveal" style="transition-delay:0.3s">
+          <div class="icon-wrap"><svg><use href="#icon-users"/></svg></div>
+          <h3>Communauté Unie</h3>
+          <p>Une famille de croyants engagés dans la fraternité et l'entraide mutuelle.</p>
+        </div>
+        <div class="card-premium about-card reveal" style="transition-delay:0.45s">
+          <div class="icon-wrap"><svg><use href="#icon-globe"/></svg></div>
+          <h3>Impact Global</h3>
+          <p>Une vision missionnaire qui s'étend au-delà des frontières pour toucher les nations.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= STATS ========================= -->
+  <section class="stats-section">
+    <div class="stats-bg"></div>
+    <div class="container" style="position:relative">
+      <div class="stats-grid">
+        <div class="stat-item reveal-scale">
+          <div class="value text-gradient-gold">5,000+</div>
+          <div class="label">Membres actifs</div>
+        </div>
+        <div class="stat-item reveal-scale" style="transition-delay:0.15s">
+          <div class="value text-gradient-gold">15+</div>
+          <div class="label">Années de service</div>
+        </div>
+        <div class="stat-item reveal-scale" style="transition-delay:0.3s">
+          <div class="value text-gradient-gold">200+</div>
+          <div class="label">Événements par an</div>
+        </div>
+        <div class="stat-item reveal-scale" style="transition-delay:0.45s">
+          <div class="value text-gradient-gold">50+</div>
+          <div class="label">Ministères</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= PASTOR ========================= -->
+  <section id="pasteur" class="section-padding pastor-section">
+    <div class="pastor-bg-glow"></div>
+    <div class="container">
+      <div class="pastor-grid">
+        <div class="pastor-image-wrap reveal-left">
+          <div class="pastor-image">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800&q=80" alt="Pasteur principal" loading="lazy">
+            <div class="overlay"></div>
+          </div>
+          <div class="pastor-deco"></div>
+        </div>
+        <div class="pastor-content reveal-right">
+          <p class="label-gold">Notre Berger</p>
+          <h2>Pasteur <span class="text-gradient-gold">Principal</span></h2>
+          <p>Serviteur de Dieu dévoué et visionnaire, notre pasteur guide L'Arche de l'Alliance avec sagesse, humilité et une passion ardente pour le Royaume de Dieu.</p>
+          <p>Son ministère est marqué par une onction puissante, une prédication transformatrice et un amour inconditionnel pour chaque membre de la communauté.</p>
+          <p>Sous sa direction spirituelle, l'église a connu une croissance remarquable, touchant des milliers de vies et établissant un héritage de foi durable.</p>
+          <div class="pastor-stats">
+            <div><div class="num">20+</div><div class="desc">Années de ministère</div></div>
+            <div><div class="num">5000+</div><div class="desc">Vies transformées</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= PROGRAMS ========================= -->
+  <section id="programmes" class="section-padding bg-gradient-celestial">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="label-gold">Nos activités</p>
+        <h2>Programmes <span class="text-gradient-gold">Spirituels</span></h2>
+      </div>
+
+      <div class="programs-grid">
+        <div class="card-premium program-card reveal">
+          <div class="program-header">
+            <div class="program-icon"><svg><use href="#icon-book"/></svg></div>
+            <div>
+              <h3>Culte du Dimanche</h3>
+              <div class="time">Dimanche 9h - 12h</div>
+              <p>Célébration principale avec louange, prière et prédication puissante.</p>
+            </div>
+          </div>
+        </div>
+        <div class="card-premium program-card reveal" style="transition-delay:0.1s">
+          <div class="program-header">
+            <div class="program-icon"><svg><use href="#icon-calendar"/></svg></div>
+            <div>
+              <h3>Étude Biblique</h3>
+              <div class="time">Mercredi 18h - 20h</div>
+              <p>Approfondissement de la Parole de Dieu dans un cadre intime et édifiant.</p>
+            </div>
+          </div>
+        </div>
+        <div class="card-premium program-card reveal" style="transition-delay:0.2s">
+          <div class="program-header">
+            <div class="program-icon"><svg><use href="#icon-clock"/></svg></div>
+            <div>
+              <h3>Veillée de Prière</h3>
+              <div class="time">Vendredi 21h - 00h</div>
+              <p>Nuit de prière intense et d'intercession pour la communauté et les nations.</p>
+            </div>
+          </div>
+        </div>
+        <div class="card-premium program-card reveal" style="transition-delay:0.3s">
+          <div class="program-header">
+            <div class="program-icon"><svg><use href="#icon-music"/></svg></div>
+            <div>
+              <h3>Chorale & Louange</h3>
+              <div class="time">Samedi 15h - 17h</div>
+              <p>Répétitions de louange et adoration pour glorifier le Seigneur.</p>
+            </div>
+          </div>
+        </div>
+        <div class="card-premium program-card reveal" style="transition-delay:0.4s">
+          <div class="program-header">
+            <div class="program-icon"><svg><use href="#icon-users"/></svg></div>
+            <div>
+              <h3>Groupe de Jeunes</h3>
+              <div class="time">Samedi 10h - 12h</div>
+              <p>Espace dédié à la jeunesse pour grandir dans la foi et la communion.</p>
+            </div>
+          </div>
+        </div>
+        <div class="card-premium program-card reveal" style="transition-delay:0.5s">
+          <div class="program-header">
+            <div class="program-icon"><svg><use href="#icon-baby"/></svg></div>
+            <div>
+              <h3>École du Dimanche</h3>
+              <div class="time">Dimanche 9h - 11h</div>
+              <p>Enseignement biblique adapté pour les enfants de tous âges.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= TESTIMONIALS ========================= -->
+  <section class="section-padding bg-gradient-navy testimonials-section">
+    <div class="testimonials-blob"></div>
+    <div class="container" style="position:relative">
+      <div class="section-header reveal">
+        <p class="label-gold">Témoignages</p>
+        <h2>Vies <span class="text-gradient-gold">Transformées</span></h2>
+      </div>
+
+      <div class="testimonial-carousel">
+        <div class="testimonial-slide" id="testimonialSlide">
+          <div class="card-premium testimonial-card">
+            <svg class="quote-icon"><use href="#icon-quote"/></svg>
+            <p id="testimonialText">L'Arche de l'Alliance a transformé ma vie. J'ai trouvé une famille spirituelle qui m'a accueillie avec tant d'amour et de grâce.</p>
+            <div class="name" id="testimonialName">Marie K.</div>
+            <div class="role" id="testimonialRole">Membre depuis 2018</div>
+          </div>
+        </div>
+        <div class="carousel-nav">
+          <button id="prevTestimonial" aria-label="Précédent"><svg><use href="#icon-chevron-left"/></svg></button>
+          <div class="carousel-dots" id="carouselDots"></div>
+          <button id="nextTestimonial" aria-label="Suivant"><svg><use href="#icon-chevron-right"/></svg></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= SERMONS ========================= -->
+  <section id="sermons" class="section-padding">
+    <div class="container">
+      <div class="sermons-header reveal">
+        <div>
+          <p class="label-gold">Prédications</p>
+          <h2>Derniers <span class="text-gradient-gold">Sermons</span></h2>
+        </div>
+        <a href="#">Voir tout &rarr;</a>
+      </div>
+
+      <div class="sermons-scroll">
+        <div class="sermon-card reveal">
+          <div class="sermon-thumb">
+            <img src="https://images.unsplash.com/photo-1529070538774-1843cb3265df?w=600&q=80" alt="Sermon" loading="lazy">
+            <div class="play-overlay"><div class="play-btn"><svg><use href="#icon-play"/></svg></div></div>
+            <div class="duration-badge"><svg><use href="#icon-clock-fill"/></svg><span>45 min</span></div>
+          </div>
+          <h3>La Puissance de la Prière</h3>
+          <div class="meta">Pasteur Principal • Mars 2026</div>
+        </div>
+        <div class="sermon-card reveal" style="transition-delay:0.1s">
+          <div class="sermon-thumb">
+            <img src="https://images.unsplash.com/photo-1438232992991-995b7058d2a2?w=600&q=80" alt="Sermon" loading="lazy">
+            <div class="play-overlay"><div class="play-btn"><svg><use href="#icon-play"/></svg></div></div>
+            <div class="duration-badge"><svg><use href="#icon-clock-fill"/></svg><span>38 min</span></div>
+          </div>
+          <h3>Marcher dans la Foi</h3>
+          <div class="meta">Pasteur Principal • Fév 2026</div>
+        </div>
+        <div class="sermon-card reveal" style="transition-delay:0.2s">
+          <div class="sermon-thumb">
+            <img src="https://images.unsplash.com/photo-1507692049790-de5b95a0f7bd?w=600&q=80" alt="Sermon" loading="lazy">
+            <div class="play-overlay"><div class="play-btn"><svg><use href="#icon-play"/></svg></div></div>
+            <div class="duration-badge"><svg><use href="#icon-clock-fill"/></svg><span>52 min</span></div>
+          </div>
+          <h3>L'Amour Inconditionnel de Dieu</h3>
+          <div class="meta">Pasteur Principal • Jan 2026</div>
+        </div>
+        <div class="sermon-card reveal" style="transition-delay:0.3s">
+          <div class="sermon-thumb">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&q=80" alt="Sermon" loading="lazy">
+            <div class="play-overlay"><div class="play-btn"><svg><use href="#icon-play"/></svg></div></div>
+            <div class="duration-badge"><svg><use href="#icon-clock-fill"/></svg><span>41 min</span></div>
+          </div>
+          <h3>La Victoire en Christ</h3>
+          <div class="meta">Pasteur Principal • Déc 2025</div>
+        </div>
+        <div class="sermon-card reveal" style="transition-delay:0.4s">
+          <div class="sermon-thumb">
+            <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=600&q=80" alt="Sermon" loading="lazy">
+            <div class="play-overlay"><div class="play-btn"><svg><use href="#icon-play"/></svg></div></div>
+            <div class="duration-badge"><svg><use href="#icon-clock-fill"/></svg><span>35 min</span></div>
+          </div>
+          <h3>Renouveler son Esprit</h3>
+          <div class="meta">Pasteur Principal • Nov 2025</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= GALLERY ========================= -->
+  <section id="galerie" class="section-padding bg-gradient-celestial">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="label-gold">Moments de grâce</p>
+        <h2>Notre <span class="text-gradient-gold">Galerie</span></h2>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item span-2 reveal-scale" onclick="openLightbox(this)">
+          <img src="https://images.unsplash.com/photo-1529070538774-1843cb3265df?w=800&q=80" alt="Culte" loading="lazy">
+          <div class="overlay"><span>Culte</span></div>
+        </div>
+        <div class="gallery-item reveal-scale" style="transition-delay:0.1s" onclick="openLightbox(this)">
+          <img src="https://images.unsplash.com/photo-1438232992991-995b7058d2a2?w=600&q=80" alt="Chorale" loading="lazy">
+          <div class="overlay"><span>Chorale</span></div>
+        </div>
+        <div class="gallery-item reveal-scale" style="transition-delay:0.2s" onclick="openLightbox(this)">
+          <img src="https://images.unsplash.com/photo-1507692049790-de5b95a0f7bd?w=600&q=80" alt="Entraide" loading="lazy">
+          <div class="overlay"><span>Entraide</span></div>
+        </div>
+        <div class="gallery-item reveal-scale" style="transition-delay:0.3s" onclick="openLightbox(this)">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&q=80" alt="Jeunesse" loading="lazy">
+          <div class="overlay"><span>Jeunesse</span></div>
+        </div>
+        <div class="gallery-item reveal-scale" style="transition-delay:0.4s" onclick="openLightbox(this)">
+          <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=600&q=80" alt="Baptême" loading="lazy">
+          <div class="overlay"><span>Baptême</span></div>
+        </div>
+        <div class="gallery-item span-2-cols reveal-scale" style="transition-delay:0.5s" onclick="openLightbox(this)">
+          <img src="https://images.unsplash.com/photo-1548625361-1d71f3c51c1c?w=800&q=80" alt="Église" loading="lazy">
+          <div class="overlay"><span>Église</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= DONATE ========================= -->
+  <section id="donner" class="section-padding donate-section">
+    <div class="donate-bg"></div>
+    <div class="container" style="position:relative">
+      <div class="section-header reveal">
+        <p class="label-gold">Soutenir l'œuvre</p>
+        <h2>Donnez pour <span class="text-gradient-gold">l'Œuvre de Dieu</span></h2>
+        <p>Votre générosité permet de bâtir le Royaume de Dieu, soutenir les missions et transformer des vies. Chaque don compte et fait une différence éternelle.</p>
+      </div>
+
+      <div class="donate-grid">
+        <div class="card-premium donate-card reveal">
+          <div class="icon-wrap"><svg><use href="#icon-heart"/></svg></div>
+          <h3>Dîmes & Offrandes</h3>
+          <p>Honorez Dieu avec vos premiers fruits et participez à la croissance de l'église.</p>
+          <button class="btn-gold">Donner</button>
+        </div>
+        <div class="card-premium donate-card reveal" style="transition-delay:0.15s">
+          <div class="icon-wrap"><svg><use href="#icon-gift"/></svg></div>
+          <h3>Dons Spéciaux</h3>
+          <p>Soutenez nos projets missionnaires et nos campagnes d'évangélisation.</p>
+          <button class="btn-gold">Donner</button>
+        </div>
+        <div class="card-premium donate-card reveal" style="transition-delay:0.3s">
+          <div class="icon-wrap"><svg><use href="#icon-building"/></svg></div>
+          <h3>Projet Construction</h3>
+          <p>Contribuez à la construction de notre nouveau temple pour accueillir plus de fidèles.</p>
+          <button class="btn-gold">Donner</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= CONTACT ========================= -->
+  <section id="contact" class="section-padding bg-gradient-navy">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="label-gold">Nous contacter</p>
+        <h2>Restez <span class="text-gradient-gold">Connectés</span></h2>
+      </div>
+
+      <div class="contact-grid">
+        <div class="reveal-left">
+          <form class="contact-form" id="contactForm">
+            <div>
+              <label for="name">Nom complet</label>
+              <input type="text" id="name" placeholder="Votre nom" required>
+            </div>
+            <div>
+              <label for="email">Email</label>
+              <input type="email" id="email" placeholder="votre@email.com" required>
+            </div>
+            <div>
+              <label for="message">Message</label>
+              <textarea id="message" rows="5" placeholder="Votre message..." required></textarea>
+            </div>
+            <button type="submit" class="btn-gold">
+              <svg width="16" height="16"><use href="#icon-send"/></svg>
+              Envoyer le Message
+            </button>
+          </form>
+        </div>
+
+        <div class="contact-info reveal-right">
+          <div class="card-premium info-card">
+            <div class="icon-box"><svg><use href="#icon-map-pin"/></svg></div>
+            <div>
+              <h3>Adresse</h3>
+              <p>Commune de Kimbanseke, Kinshasa<br>République Démocratique du Congo</p>
+            </div>
+          </div>
+          <div class="card-premium info-card">
+            <div class="icon-box"><svg><use href="#icon-phone"/></svg></div>
+            <div>
+              <h3>Téléphone</h3>
+              <p>+243 XXX XXX XXX</p>
+            </div>
+          </div>
+          <div class="card-premium info-card">
+            <div class="icon-box"><svg><use href="#icon-mail"/></svg></div>
+            <div>
+              <h3>Email</h3>
+              <p>contact@archedelalliance.cd</p>
+            </div>
+          </div>
+          <div class="map-frame">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d63708.84476759984!2d15.3355!3d-4.4419!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1a6a33d4df4e5e4b%3A0x620f2a7fdfb7ca5a!2sKimbanseke!5e0!3m2!1sfr!2scd!4v1700000000000!5m2!1sfr!2scd" allowfullscreen loading="lazy" title="Localisation"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= FOOTER ========================= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <div class="logo-icon">A</div>
+            <span>L'Arche de l'Alliance</span>
+          </div>
+          <p class="footer-desc">Église L'Arche de l'Alliance Kimbanseke — Un lieu de foi, de transformation et de grâce divine au cœur de Kinshasa.</p>
+          <div class="footer-socials">
+            <a href="#" aria-label="Facebook"><svg><use href="#icon-facebook"/></svg></a>
+            <a href="#" aria-label="Instagram"><svg><use href="#icon-instagram"/></svg></a>
+            <a href="#" aria-label="YouTube"><svg><use href="#icon-youtube"/></svg></a>
+            <a href="#" aria-label="Twitter"><svg><use href="#icon-twitter"/></svg></a>
+          </div>
+        </div>
+        <div>
+          <h4>Liens rapides</h4>
+          <ul class="footer-links">
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#apropos">À Propos</a></li>
+            <li><a href="#programmes">Programmes</a></li>
+            <li><a href="#sermons">Sermons</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Horaires</h4>
+          <ul class="footer-hours">
+            <li>Dimanche: 9h - 12h</li>
+            <li>Mercredi: 18h - 20h</li>
+            <li>Vendredi: 21h - 00h</li>
+            <li>Samedi: 10h - 17h</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 L'Arche de l'Alliance Kimbanseke. Tous droits réservés.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================= WHATSAPP ========================= -->
+  <a href="https://wa.me/243XXXXXXXXX" target="_blank" rel="noopener noreferrer" class="whatsapp-btn" aria-label="Contacter via WhatsApp">
+    <svg><use href="#icon-message"/></svg>
+  </a>
+
+  <!-- ========================= LIGHTBOX ========================= -->
+  <div class="lightbox" id="lightbox" onclick="closeLightbox(event)">
+    <button class="lightbox-close" onclick="closeLightboxBtn(event)" aria-label="Fermer">
+      <svg><use href="#icon-close"/></svg>
+    </button>
+    <img id="lightboxImg" src="" alt="">
+  </div>
+
+  <!-- ========================= SCRIPTS ========================= -->
+  <script>
+    // Testimonials data
+    const testimonials = [
+      { name: "Marie K.", text: "L'Arche de l'Alliance a transformé ma vie. J'ai trouvé une famille spirituelle qui m'a accueillie avec tant d'amour et de grâce.", role: "Membre depuis 2018" },
+      { name: "Jean-Pierre M.", text: "Grâce aux enseignements puissants du pasteur, ma foi a été renouvelée. Je vis aujourd'hui dans la victoire et la plénitude de Dieu.", role: "Membre depuis 2015" },
+      { name: "Grace N.", text: "L'atmosphère de prière dans cette église est incomparable. Chaque culte est une expérience divine qui me rapproche du Seigneur.", role: "Membre depuis 2020" },
+      { name: "David L.", text: "Le groupe de jeunes m'a aidé à découvrir mon appel et à développer mes dons spirituels. Cette église investit dans la nouvelle génération.", role: "Membre depuis 2021" },
+    ];
+
+    let currentTestimonial = 0;
+    const testimonialText = document.getElementById('testimonialText');
+    const testimonialName = document.getElementById('testimonialName');
+    const testimonialRole = document.getElementById('testimonialRole');
+    const carouselDots = document.getElementById('carouselDots');
+
+    function renderDots() {
+      carouselDots.innerHTML = '';
+      testimonials.forEach((_, i) => {
+        const btn = document.createElement('button');
+        btn.className = 'carousel-dot' + (i === currentTestimonial ? ' active' : '');
+        btn.onclick = () => { currentTestimonial = i; updateTestimonial(); };
+        carouselDots.appendChild(btn);
+      });
+    }
+
+    function updateTestimonial() {
+      const t = testimonials[currentTestimonial];
+      testimonialText.textContent = '"' + t.text + '"';
+      testimonialName.textContent = t.name;
+      testimonialRole.textContent = t.role;
+      renderDots();
+    }
+
+    document.getElementById('prevTestimonial').onclick = () => {
+      currentTestimonial = currentTestimonial === 0 ? testimonials.length - 1 : currentTestimonial - 1;
+      updateTestimonial();
+    };
+
+    document.getElementById('nextTestimonial').onclick = () => {
+      currentTestimonial = currentTestimonial === testimonials.length - 1 ? 0 : currentTestimonial + 1;
+      updateTestimonial();
+    };
+
+    renderDots();
+
+    // Mobile menu
+    const mobileToggle = document.getElementById('mobileToggle');
+    const mobileMenu = document.getElementById('mobileMenu');
+    let menuOpen = false;
+
+    mobileToggle.onclick = () => {
+      menuOpen = !menuOpen;
+      mobileMenu.classList.toggle('open', menuOpen);
+      mobileToggle.querySelector('use').setAttribute('href', menuOpen ? '#icon-x' : '#icon-menu');
+    };
+
+    document.querySelectorAll('.mobile-menu a').forEach(a => {
+      a.onclick = () => {
+        menuOpen = false;
+        mobileMenu.classList.remove('open');
+        mobileToggle.querySelector('use').setAttribute('href', '#icon-menu');
+      };
+    });
+
+    // Navbar scroll effect
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 50);
+    });
+
+    // Scroll reveal
+    const revealElements = document.querySelectorAll('.reveal, .reveal-left, .reveal-right, .reveal-scale');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('active');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '-50px' });
+
+    revealElements.forEach(el => observer.observe(el));
+
+    // Lightbox
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightboxImg');
+
+    function openLightbox(el) {
+      const img = el.querySelector('img');
+      lightboxImg.src = img.src;
+      lightboxImg.alt = img.alt;
+      lightbox.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeLightbox(e) {
+      if (e.target === lightbox) {
+        lightbox.classList.remove('open');
+        document.body.style.overflow = '';
+      }
+    }
+
+    function closeLightboxBtn(e) {
+      e.stopPropagation();
+      lightbox.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        lightbox.classList.remove('open');
+        document.body.style.overflow = '';
+      }
+    });
+
+    // Contact form
+    document.getElementById('contactForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      alert('Merci pour votre message ! Nous vous recontacterons très bientôt.');
+      e.target.reset();
+    });
+
+    // Auto-advance testimonials
+    setInterval(() => {
+      currentTestimonial = currentTestimonial === testimonials.length - 1 ? 0 : currentTestimonial + 1;
+      updateTestimonial();
+    }, 6000);
+  </script>
+</body>
+</html>
